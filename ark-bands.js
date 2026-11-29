@@ -68,3 +68,40 @@ window.ARK = {
     hero.append(p);
   }
 })();
+
+/* Homepage only: surface the proposed university offering without changing the youth programme. */
+(function () {
+  const home = document.querySelector('main#main > #sample');
+  if (!home || !document.getElementById('about-site') || document.getElementById('meritum-university')) return;
+  const catalog = 'meritum/microcredentials.html';
+  const tracks = [
+    ['Constitutional engineering & on-chain institutions', [['a1','Comparative Constitutional Design & Voluntary Public Finance'],['a2','Smart-Contract Law, Digital Registries & Arbitration']]],
+    ['Evidence, AI auditing & privacy architecture', [['b1','Algorithmic Auditing & Evidentiary Reasoning'],['b2','Privacy-Preserving Systems & Verifiable Credentials']]],
+    ['Bioregional stewardship & self-directed learning', [['c1','Transboundary Watershed & Bioregional Governance'],['c2','Self-Directed Learning Design & Micro-Pod Facilitation']]]
+  ];
+  const section = document.createElement('section');
+  section.className = 'section wash';
+  section.id = 'meritum-university';
+  section.setAttribute('aria-labelledby', 'meritum-university-title');
+  section.innerHTML = `<div class="wrap">
+    <p class="eyebrow">Higher education · proposed offering</p>
+    <h2 id="meritum-university-title">Meritum College: the university pathway</h2>
+    <p class="intro">A proposed bridge from secondary school to university, work and civic life, plus six portfolio-based microcredentials for university-level learners aged 18 and over. This is separate from ARK’s ages 6 to 18 enrichment.</p>
+    <div class="ctas"><a class="btn" href="meritum/">Explore Meritum College</a><a class="btn line" href="${catalog}">See the full university catalogue</a><a class="btn line" href="meritum/microcredential-a.html">Faculty: view the sample syllabus</a></div>
+    <div class="grid3">${tracks.map(([title, courses]) => `<article class="card"><h3>${title}</h3><ul>${courses.map(([id, name]) => `<li><a href="${catalog}#${id}">${name}</a></li>`).join('')}</ul></article>`).join('')}</div>
+    <p>Start with one microcredential or explore the proposed three-badge certificate. Each uses a five-stage portfolio: question, evidence, build, revise and reflect. The <a href="meritum/microcredential-a.html">Comparative Constitutionalism &amp; Civic Argumentation</a> syllabus includes five weekly assignments and reusable student templates.</p>
+    <p class="note"><strong>In development.</strong> Meritum is not enrolling, is not accredited and does not award degrees or academic credit. Any academic credit would require approval by a partner university.</p>
+  </div>`;
+  home.before(section);
+  function addLink(area, label, classes) {
+    if (!area) return;
+    const link = document.createElement('a');
+    link.href = '#meritum-university';
+    link.textContent = label;
+    if (classes) link.className = classes;
+    area.append(link);
+  }
+  addLink(document.querySelector('header nav .links'), 'Meritum College');
+  addLink(document.querySelector('header .ctas'), 'University pathway', 'btn line');
+  addLink(document.querySelector('footer .fl'), 'Meritum College');
+})();
