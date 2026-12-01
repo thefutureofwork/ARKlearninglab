@@ -44,6 +44,12 @@ window.ARK = {
   }
 };
 
+/* The homepage age picker renders band descriptions as HTML. Keep the shared portfolio copy plain. */
+if (document.querySelector('#pathways #bandline')) {
+  const architects = window.ARK.bands.find(band => band.k === '15-18');
+  architects.line += ' <a href="meritum/">Explore Meritum College</a>, a planned next step after secondary school.';
+}
+
 /* The portfolio is the record; the separate Proof Kit checks its signed certificate. */
 (function () {
   const proofText = 'The Proof Kit is a sample-work demo for making and checking a signed project certificate. It can check the signature and, if you choose to share the files, whether they match what was signed. It doesn’t upload the files, grade the work or prove who made it.';
