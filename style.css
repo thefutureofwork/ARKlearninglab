@@ -18,7 +18,17 @@ nav .brand{font-size:0;line-height:0;color:transparent;width:172px;height:84px;p
 .where{background:var(--ink)!important}
 .path.unschool{--pc:var(--ink)!important;--pcf:var(--sun)!important}
 .path.liberverse{--pc:var(--ink)!important;--pcf:var(--sun)!important}
-.compare thead th:nth-child(3),.compare td:nth-child(3),.compare thead th:nth-child(4),.compare td:nth-child(4){background:var(--wash)!important}
+.compare thead th:nth-child(3),.compare td:nth-child(3){background:var(--wash)!important}.compare thead th:nth-child(4),.compare td:nth-child(4){background:#fff!important}
 .map{background:var(--ink)!important}
 .artifact-chart path:nth-of-type(2){stroke:var(--ink)!important}
 .pk{--pk-d:var(--ink)!important}
+/* Tidy-up, Wed 2 Dec 2026: logo tile shows it goes home, Home is a clear button in every menu, plain text links are bold and underlined, buttons react, crypto billing block. Flag gold and black only. */
+:root{--sun-deep:oklch(.62 .13 85)}
+nav .brand{position:relative;transition:transform .15s}nav .brand:hover{transform:translateY(-1px)}nav .brand::after{content:"Home";position:absolute;left:50%;bottom:-11px;transform:translateX(-50%);padding:3px 9px;border-radius:999px;background:var(--ink);color:var(--sun);font:600 12px/1.2 var(--sans);letter-spacing:.04em;opacity:0;transition:opacity .15s}nav .brand:hover::after,nav .brand:focus-visible::after{opacity:1}
+nav .links a{border-radius:999px}nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+nav .links a[href="./"],nav .links a[href="../"]{padding:9px 16px;margin:2px 0;min-height:42px;background:var(--ink);color:var(--sun);font-weight:600;text-decoration:none}nav .links a[href="./"]::before,nav .links a[href="../"]::before{content:"\2302\00a0"}nav .links a[href="./"]:hover,nav .links a[href="../"]:hover{background:var(--paper);color:var(--ink);text-decoration:none}
+main a:not([class]){font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:var(--sun-deep);border-radius:2px;transition:background .15s}main a:not([class]):hover{background:var(--sun);color:var(--ink);text-decoration-color:var(--ink)}
+.where a:not([class]),.buy a:not([class]){text-decoration-color:currentColor}
+footer a:hover{text-decoration:underline;text-decoration-thickness:2px}
+.btn{transition:transform .15s,background .15s,color .15s}.btn:hover{transform:translateY(-1px)}.btn:active{transform:scale(.98)}.btn.line:hover{background:var(--sun);color:var(--ink)}.buy .btn.line:hover{color:var(--ink)}
+.pay-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px}.coin{background:white;border:2px solid var(--ink);border-radius:8px;padding:16px 18px}.coin b{display:block;font:700 22px/1.15 var(--display)}.coin span{display:block;margin-top:6px;font:500 13px/1.35 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}.coin.main{background:var(--sun)}.pay-note{max-width:880px}@media(max-width:860px){.pay-grid{grid-template-columns:1fr 1fr}}@media(max-width:420px){.pay-grid{grid-template-columns:1fr}}
