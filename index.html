@@ -22,7 +22,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Hind:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <style>
-:root{--sky:oklch(.45 .09 245)}
 header.top{overflow:visible}.top nav{position:relative}.home-hero{max-width:1100px;padding-top:44px;padding-bottom:36px}.home-hero h1{max-width:1000px}.home-hero .lead{max-width:800px}.hero-kicker{font:700 clamp(32px,5vw,58px)/1.04 var(--display);letter-spacing:-.035em;margin:12px 0 0;max-width:950px}.hero-kicker span{display:block}
 .micro-label{font:500 14px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--river);margin:0}
 .site-intro{background:var(--paper);border:2px solid var(--ink);border-radius:8px;padding:22px 24px;margin-top:26px;max-width:980px}.site-intro h2{font-size:clamp(24px,3vw,30px);margin:0 0 12px}.site-intro ul{margin:0;padding-left:22px;display:grid;gap:8px;font-size:18px;line-height:1.5}.site-intro li b{font-family:var(--display)}
@@ -39,7 +38,7 @@ header.top{overflow:visible}.top nav{position:relative}.home-hero{max-width:1100
 .bandline{font-size:19px;margin:12px 0 0}
 /* 2 · Pathways as activities */
 .paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px}.path{display:flex;flex-direction:column;background:white;border:1px solid var(--rule);border-top:8px solid var(--pc);border-radius:8px;padding:22px}.path h3{font-size:27px;margin-top:4px}.path .micro-label{color:var(--ink-2)}.path .who{font-size:16px;color:var(--ink-2);margin:12px 0 0}.path ol{list-style:none;counter-reset:a;margin:8px 0 0;padding:0;display:grid;gap:10px}.path ol li{counter-increment:a;position:relative;padding-left:40px;font-size:17px;line-height:1.45}.path ol li::before{content:counter(a);position:absolute;left:0;top:-1px;width:28px;height:28px;border-radius:50%;background:var(--pc);color:var(--pcf);display:grid;place-items:center;font:700 15px var(--display)}.path .goes{margin:16px 0 0;padding:12px 14px;background:var(--paper);border-radius:6px;font-size:16px;max-width:none}.path .goes b{display:block;font:500 13px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--river)}.path .meta{margin:14px 0 0;padding-top:12px;font-size:15px;color:var(--ink-2);margin-top:auto}.path .meta+p{margin:6px 0 0}.path a{font-weight:600}
-.path.core{--pc:var(--sun);--pcf:var(--ink)}.path.unschool{--pc:var(--river);--pcf:white}.path.liberverse{--pc:var(--sky);--pcf:white}
+.path.core{--pc:var(--sun);--pcf:var(--ink)}.path.unschool{--pc:var(--ink);--pcf:var(--sun)}.path.liberverse{--pc:var(--ink);--pcf:var(--sun)}
 /* 3 · Portfolio */
 .pf{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;position:relative}.pf::before{content:"";position:absolute;left:4%;right:4%;top:27px;height:10px;border-radius:5px;background:var(--river)}.pf li{position:relative;padding:0 8px}.pf .dot{position:relative;display:grid;place-items:center;width:64px;height:64px;margin:0 auto;border-radius:50%;background:var(--sun);border:4px solid var(--ink);font:700 24px var(--display)}.pf h3{font-size:20px;text-align:center;margin-top:12px}.pf .q{font-size:15px;color:var(--ink-2);text-align:center;margin:4px auto 0}.pf .ex{margin:12px 0 0;padding:12px;background:white;border:1px solid var(--rule);border-radius:6px;font-size:16px;min-height:96px;max-width:none}.pf .ex b{display:block;font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--river)}
 .pfrules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}.pfrules div{background:var(--wash);border-radius:6px;padding:16px 18px}.pfrules b{display:block;font:700 19px var(--display)}.pfrules span{display:block;font-size:16px;color:var(--ink-2);margin-top:4px}
@@ -102,7 +101,7 @@ header.top{overflow:visible}.top nav{position:relative}.home-hero{max-width:1100
 <p class="artifact-tag">Illustrative example · not a real learner’s work</p>
 <div class="artifact-sheet">
 <p class="artifact-field"><b>Question</b>Is the Danube lower in late summer than in spring?</p>
-<svg class="artifact-chart" viewBox="0 0 320 150" role="img" aria-labelledby="chart-title chart-desc"><title id="chart-title">Sketch of river level by month</title><desc id="chart-desc">A hand-drawn style line that is high in April and May and drops to its lowest point in August and September.</desc><path d="M20 130H310M20 130V12" stroke="oklch(.2 .02 95)" stroke-width="2" fill="none"/><path d="M28 74 C60 52 84 30 112 32 S170 70 204 104 S256 118 300 96" stroke="oklch(.42 .1 140)" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="112" cy="32" r="6" fill="oklch(.86 .165 92)" stroke="oklch(.2 .02 95)" stroke-width="2"/><circle cx="236" cy="113" r="6" fill="oklch(.86 .165 92)" stroke="oklch(.2 .02 95)" stroke-width="2"/><text x="96" y="18" font-size="13" fill="oklch(.2 .02 95)">May high</text><text x="206" y="144" font-size="13" fill="oklch(.2 .02 95)">Aug low</text></svg>
+<svg class="artifact-chart" viewBox="0 0 320 150" role="img" aria-labelledby="chart-title chart-desc"><title id="chart-title">Sketch of river level by month</title><desc id="chart-desc">A hand-drawn style line that is high in April and May and drops to its lowest point in August and September.</desc><path d="M20 130H310M20 130V12" stroke="oklch(.2 .02 95)" stroke-width="2" fill="none"/><path d="M28 74 C60 52 84 30 112 32 S170 70 204 104 S256 118 300 96" stroke="oklch(.2 .02 95)" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="112" cy="32" r="6" fill="oklch(.86 .165 92)" stroke="oklch(.2 .02 95)" stroke-width="2"/><circle cx="236" cy="113" r="6" fill="oklch(.86 .165 92)" stroke="oklch(.2 .02 95)" stroke-width="2"/><text x="96" y="18" font-size="13" fill="oklch(.2 .02 95)">May high</text><text x="206" y="144" font-size="13" fill="oklch(.2 .02 95)">Aug low</text></svg>
 <p class="artifact-field"><b>Finding</b>The river was highest in May and lowest in August.</p>
 <p class="artifact-field"><b>What the data can’t prove</b>It doesn’t show why. Rain, snowmelt and dams could all matter.</p>
 </div>
@@ -228,7 +227,7 @@ header.top{overflow:visible}.top nav{position:relative}.home-hero{max-width:1100
 <p class="eyebrow">7 · Support and readiness</p>
 <h2 id="logistics-title">The practical details, without the guesswork.</h2>
 <div class="grid3"><article class="card status-card"><p class="micro-label">Weekly time</p><h3>Depends on the route</h3><p>Core Academy: 60–90 minutes per lesson. UnSchool: roughly 2–4 project hours a week. LIBERVERSE: about 90 minutes a week.</p></article><article class="card status-card"><p class="micro-label">Mentor support</p><h3>Still being defined</h3><p>Draft plans describe online kickoff, review and facilitator check-ins. The mentor roster and mentor-to-learner ratio are not yet confirmed.</p></article><article class="card status-card"><p class="micro-label">Readiness</p><h3>Not open for enrolment</h3><p>Curriculum, safeguarding, staffing and local legal review are still in development. Nothing here is a live booking or purchase offer.</p></article></div>
-<p class="note"><a href="pricing.html">Explore the draft learning formats</a>.</p>
+<p class="note"><a href="pricing.html">Explore the draft learning formats</a> and <a href="pricing.html#payment">how payment will work, including cryptocurrency</a>.</p>
 <div class="current-note"><strong>Not a school or credential.</strong><p>ARK Learning Lab is a non-formal enrichment programme in development, not an accredited school or qualification. Families remain responsible for local education requirements.</p></div>
 </div></section>
 
@@ -237,6 +236,7 @@ header.top{overflow:visible}.top nav{position:relative}.home-hero{max-width:1100
 <h2 id="next-title">No pressure to enrol. Start with the details.</h2>
 <details><summary>What does a normal week look like?</summary><p>It depends on the pathway: Core Academy is one or two lessons of 60–90 minutes, UnSchool is roughly 2–4 project hours, and LIBERVERSE is about 90 minutes. Each session ends with one piece of work filed in the portfolio. You spend about two minutes a session checking in, and ten minutes every fourth lesson reviewing the portfolio together.</p></details>
 <details><summary>Can children earn Liberland Merits or crypto?</summary><p>No. Learners never get crypto wallets, tokens, payments or Liberland Merits. A finished portfolio earns a printable certificate for the learner’s age band instead.</p></details>
+<details><summary>Can parents pay in cryptocurrency?</summary><p>Yes, once enrolment opens. Adults will be able to pay ARK invoices in Bitcoin, Ethereum, US dollar stablecoins or Liberland Dollars, as well as by card or bank transfer. Nothing can be paid yet. <a href="pricing.html#payment">See how payment will work</a>.</p></details>
 <details><summary>Does the river test run at ARK Village?</summary><p>No. The ARK River Pilot is designed to run online, and no cohort is open yet. The Danube is one test river among five. ARK Village in Serbia is a possible future option only.</p></details>
 <details><summary>Can we enrol today?</summary><p>No. Enrolment is not open. The site does not accept applications, payment details or enrolments.</p></details>
 <details><summary>What is the Proof Kit?</summary><p>A working prototype for checking portfolio work. A facilitator can sign a learner’s work after parent consent, print a certificate and let anyone check it later. Files never leave the browser. <a href="proof-kit.html">Open the Proof Kit</a>.</p></details>
@@ -267,5 +267,6 @@ if(riverPath){const len=riverPath.getTotalLength(),stops=[...document.querySelec
   set(start);
 })();
 </script>
+<script src="ark-nav.js" data-home defer></script>
 </body>
 </html>
