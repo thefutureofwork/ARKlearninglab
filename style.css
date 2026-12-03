@@ -32,3 +32,31 @@ main a:not([class]){font-weight:600;text-decoration:underline;text-decoration-th
 footer a:hover{text-decoration:underline;text-decoration-thickness:2px}
 .btn{transition:transform .15s,background .15s,color .15s}.btn:hover{transform:translateY(-1px)}.btn:active{transform:scale(.98)}.btn.line:hover{background:var(--sun);color:var(--ink)}.buy .btn.line:hover{color:var(--ink)}
 .pay-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px}.coin{background:white;border:2px solid var(--ink);border-radius:8px;padding:16px 18px}.coin b{display:block;font:700 22px/1.15 var(--display)}.coin span{display:block;margin-top:6px;font:500 13px/1.35 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}.coin.main{background:var(--sun)}.pay-note{max-width:880px}@media(max-width:860px){.pay-grid{grid-template-columns:1fr 1fr}}@media(max-width:420px){.pay-grid{grid-template-columns:1fr}}
+/* LIGHT LIBERLAND FLAG THEME, Thu 3 Dec 2026. Every page goes light: warm white and pale flag-gold surfaces, bright flag gold for buttons and highlights, black only for text, thin rules and the flag's diagonal stripe. No dark bands anywhere. Uses !important so it also wins over each page's own styles. */
+:root{--paper:oklch(.995 .008 95);--wash:oklch(.975 .032 95)!important;--sun-soft:oklch(.95 .075 95);--sun-deep:oklch(.5 .11 85);--rule:oklch(.88 .03 95)}
+body{background:var(--paper)}
+header.top{background:linear-gradient(to top right,transparent calc(50% - 38px),oklch(.2 .02 95 / .05) calc(50% - 38px),oklch(.2 .02 95 / .05) calc(50% + 38px),transparent calc(50% + 38px)),var(--sun-soft)!important;border-bottom:3px solid var(--ink)}
+header .eyebrow,header.top .eyebrow{color:var(--ink-2)}.eyebrow{color:var(--sun-deep)}
+nav .brand{background-color:#fff;box-shadow:0 0 0 1px oklch(.2 .02 95 / .15),0 6px 16px -10px oklch(.2 .02 95 / .4)}nav .brand::after{background:var(--sun);color:var(--ink)}
+nav .links a[href="./"],nav .links a[href="../"]{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}nav .links a[href="./"]:hover,nav .links a[href="../"]:hover{background:var(--sun);color:var(--ink)}
+.btn{background:var(--sun);color:var(--ink);border-color:var(--ink)}.btn:hover{background:var(--ink);color:var(--sun)}.btn.line{background:#fff;color:var(--ink)}.btn.line:hover{background:var(--sun);color:var(--ink)}
+.buy .btn,.report .btn{border-color:var(--ink)!important}.buy .btn.line,.report .btn.line{background:#fff!important;color:var(--ink)!important;border-color:var(--ink)!important}.buy .btn.line:hover,.report .btn.line:hover{background:var(--sun)!important}
+.where .btn:not(.line):hover,.buy .btn:not(.line):hover,.report .btn:not(.line):hover{background:var(--ink)!important;color:var(--sun)!important}
+.where,.buy,.reflect,.report,.pk-dark,.partnav,.wherebar,footer{background:var(--sun-soft)!important;color:var(--ink)!important;--onink:var(--ink);--onink-2:var(--ink-2)}
+.where,.buy{border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}.reflect,.report,.pk-dark,.wherebar{border:2px solid var(--ink)}.partnav{border-bottom:2px solid var(--ink)}footer{border-top:3px solid var(--ink)!important}
+.status-strip{background:var(--sun)!important;color:var(--ink)!important;border-top:2px solid var(--ink)}
+.where .eyebrow,.buy .eyebrow,.where a:not(.btn),.buy a:not(.btn),.where h2,.buy h2,.place h3,.place .tag,.wherebar b,.wherebar a,.status-strip b,.report h2,.report a:not(.btn),.sos b,.reflect h3,.reflect-item h4,.reflect-output strong,.partnav a,.partnav span,footer a,.pk-dark h2{color:var(--ink)!important}
+footer a{font-weight:600}footer p{color:var(--ink-2)!important}
+.place{background:#fff;border-color:var(--rule)}.place.main{border-color:var(--ink)}
+.notthere{background:#fff!important;border:1px solid var(--rule)}.buy .callout{background:#fff!important;border-left-color:var(--ink)!important}.tier.hl{border-color:var(--ink)}
+.reflect-item,.sos li{border-color:var(--rule)!important}.reflect-item{background:#fff}.reflect-options button{background:#fff!important;border-color:var(--ink)!important}.reflect-options button[aria-pressed=true]{background:var(--sun)!important}.reflect-output{background:#fff!important;border:1px solid var(--rule)}.reflect-actions button{background:#fff!important}.reflect-actions button:hover{background:var(--sun)!important}
+.need q{background:var(--sun-soft)!important;color:var(--ink)!important;border-bottom:2px solid var(--ink)}
+.compare thead th:first-child,.outcome-table thead th,.dt thead th{background:var(--sun)!important;color:var(--ink)!important}
+.map{background:var(--wash)!important;border:2px solid var(--ink)}
+.pk-tab{background:#fff!important}
+.bandbtn[aria-pressed=true],.fbtn[aria-pressed=true],.badge.on,.pk-tab[aria-selected=true],.copy[data-done]{background:var(--sun)!important;color:var(--ink)!important;border-color:var(--ink)!important;box-shadow:inset 0 -4px 0 var(--ink)}.bandbtn[aria-pressed=true] small{color:var(--ink-2)!important}.badge.on i{background:#fff!important}
+.mstep,.place-tag,.cr .tags .age,.cr .code{background:var(--sun)!important;color:var(--ink)!important;box-shadow:inset 0 0 0 1px var(--ink)}
+.mc-path li::before,.rules li::before,.stack li::before,.sample-steps li::before{background:var(--sun)!important;color:var(--ink)!important;box-shadow:inset 0 0 0 2px var(--ink)}.sample-steps{background:var(--sun-soft)!important;border:2px solid var(--ink)}
+.print{background:var(--sun)!important;color:var(--ink)!important}
+.where a:focus-visible,footer a:focus-visible,.bandbtn:focus-visible{outline-color:var(--ink)!important}
+@media print{header.top,.where,.buy,.reflect,.report,.status-strip,footer{background:#fff!important}}

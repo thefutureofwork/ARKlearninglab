@@ -1,6 +1,7 @@
 /* ARK Learning Lab wayfinding, Wed 2 Dec 2026.
    Adds a clear Back + Home bar to every inner page, a floating Top / Home button
    and an arrow on links that leave the site (they open in a new tab).
+   Thu 3 Dec 2026: light Liberland flag theme (white, pale gold, black rules).
    No tracking, no cookies, no network requests. */
 (function(){
   var s=document.currentScript||document.querySelector('script[src$="ark-nav.js"]');
@@ -8,26 +9,32 @@
   var root=src.indexOf('../')===0?'../':'';
   var home=root||'./';
   var isHome=!!(s&&s.hasAttribute('data-home'));
-  var css='.wayfind{background:var(--ink,#17150f);color:var(--onink,#f7f0d8);font-size:16px;border-bottom:3px solid var(--sun,#f5c518)}'+
+  var css='.wayfind{background:#fffdf4;color:var(--ink,#17150f);font-size:16px;border-bottom:1px solid var(--rule,#e6dfc6)}'+
   '.wayfind .wf-in{max-width:1100px;margin:auto;padding:6px 24px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;min-height:56px}'+
-  '.wayfind a.wf-btn{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:6px 16px;border:2px solid var(--sun,#f5c518);border-radius:999px;color:var(--sun,#f5c518);background:transparent;font:600 16px/1 var(--sans,inherit);text-decoration:none;transition:background .15s,color .15s,transform .15s}'+
+  '.wayfind a.wf-btn{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:6px 16px;border:2px solid var(--ink,#17150f);border-radius:999px;color:var(--ink,#17150f);background:#fff;font:600 16px/1 var(--sans,inherit);text-decoration:none;transition:background .15s,color .15s,transform .15s}'+
   '.wayfind a.wf-btn:hover{background:var(--sun,#f5c518);color:var(--ink,#17150f)}.wayfind a.wf-btn:active{transform:scale(.97)}'+
-  '.wayfind a.wf-home{background:var(--sun,#f5c518);color:var(--ink,#17150f)}.wayfind a.wf-home:hover{background:#fff;border-color:#fff}'+
-  '.wayfind a.wf-btn:focus-visible{outline:3px solid #fff;outline-offset:2px}'+
-  '.wayfind .wf-here{margin-left:auto;font:500 13px/1.4 var(--mono,ui-monospace,monospace);letter-spacing:.06em;text-transform:uppercase;color:var(--onink-2,#e6dcbc)}'+
-  '.wayfind .wf-here a{color:var(--sun,#f5c518);text-decoration:underline;text-underline-offset:3px}'+
+  '.wayfind a.wf-home{background:var(--sun,#f5c518);color:var(--ink,#17150f)}.wayfind a.wf-home:hover{background:var(--ink,#17150f);color:var(--sun,#f5c518)}'+
+  '.wayfind a.wf-btn:focus-visible{outline:3px solid var(--ink,#17150f);outline-offset:2px}'+
+  '.wayfind .wf-here{margin-left:auto;font:500 13px/1.4 var(--mono,ui-monospace,monospace);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2,#4a4638)}'+
+  '.wayfind .wf-here a{color:var(--ink,#17150f);text-decoration:underline;text-underline-offset:3px}'+
   '.wf-float{position:fixed;right:16px;bottom:16px;z-index:50;display:flex;gap:8px;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .2s,transform .2s}'+
   '.wf-float.on{opacity:1;pointer-events:auto;transform:none}'+
-  '.wf-float a{display:inline-flex;align-items:center;min-height:48px;padding:10px 16px;border-radius:999px;background:var(--ink,#17150f);color:var(--sun,#f5c518);border:2px solid var(--sun,#f5c518);font:600 15px/1 var(--sans,inherit);text-decoration:none;box-shadow:0 1px 2px rgba(23,21,15,.45),0 10px 24px rgba(23,21,15,.25)}'+
+  '.wf-float a{display:inline-flex;align-items:center;min-height:48px;padding:10px 16px;border-radius:999px;background:#fff;color:var(--ink,#17150f);border:2px solid var(--ink,#17150f);font:600 15px/1 var(--sans,inherit);text-decoration:none;box-shadow:0 1px 2px rgba(23,21,15,.25),0 10px 24px rgba(23,21,15,.12)}'+
   '.wf-float a:hover{background:var(--sun,#f5c518);color:var(--ink,#17150f)}'+
   'a[data-ext]::after{content:"\\00a0\\2197";font-weight:700;text-decoration:none;display:inline-block}'+
   '@media(max-width:600px){.wayfind .wf-here{display:none}.wayfind .wf-in{padding:6px 16px}}'+
   '@media print{.wayfind,.wf-float{display:none!important}a[data-ext]::after{content:none}}';
+  /* Pages that do not load style.css (for example the civic voting tool) get the light flag theme here. */
+  var light=':root{--paper:#fffdf4;--wash:#fdf6d8}header{background:#fbf0b8!important;border-bottom:3px solid var(--ink,#17150f)}'+
+  'button{background:var(--sun,#f5c518);color:var(--ink,#17150f);border-color:var(--ink,#17150f)}button:hover{background:var(--ink,#17150f);color:var(--sun,#f5c518)}'+
+  'button.line{background:#fff;color:var(--ink,#17150f)}button.line:hover{background:var(--sun,#f5c518);color:var(--ink,#17150f)}'+
+  'footer{background:#fbf0b8;border-top:3px solid var(--ink,#17150f);color:var(--ink,#17150f)}';
   function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   function ready(fn){if(document.readyState!=='loading')fn();else document.addEventListener('DOMContentLoaded',fn);}
   ready(function(){
     var body=document.body,st=document.createElement('style');
-    st.id='ark-nav-css';st.textContent=css;document.head.appendChild(st);
+    var hasShared=!!document.querySelector('link[href$="style.css"]');
+    st.id='ark-nav-css';st.textContent=css+(!hasShared&&!isHome?light:'');document.head.appendChild(st);
     [].forEach.call(document.querySelectorAll('a[href^="http"]'),function(a){
       var h=a.hostname||'';
       if(h&&h!==location.hostname&&!/(^|\.)arklearninglab\.com$/.test(h)){
