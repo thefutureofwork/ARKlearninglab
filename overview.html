@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explore everything | ARK Learning Lab</title>
+<meta name="description" content="Everything ARK Learning Lab offers: a sample river project, pathway activities by age band, the five-piece portfolio, the ARK River Pilot, practical skills, formats and FAQs.">
+<link rel="canonical" href="https://www.arklearninglab.com/overview.html">
+<link rel="icon" href="ark-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Hind:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+header.top{overflow:visible}.top nav{position:relative}.home-hero{max-width:1100px;padding-top:40px;padding-bottom:36px}.home-hero h1{max-width:1000px;font-size:clamp(36px,5.4vw,60px);line-height:1.06;letter-spacing:-.03em}.home-hero .lead{max-width:800px}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.jump a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:2px solid var(--ink);border-radius:999px;background:white;color:var(--ink);font:600 16px/1 var(--sans);text-decoration:none;transition:background .15s,color .15s}.jump a:hover{background:var(--ink);color:var(--sun)}
+.micro-label{font:500 14px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--river);margin:0}
+.site-intro{background:var(--paper);border:2px solid var(--ink);border-radius:8px;padding:22px 24px;margin-top:26px;max-width:980px}.site-intro h2{font-size:clamp(24px,3vw,30px);margin:0 0 12px}.site-intro ul{margin:0;padding-left:22px;display:grid;gap:8px;font-size:18px;line-height:1.5}.site-intro li b{font-family:var(--display)}
+.status-strip{max-width:none;background:var(--ink);color:var(--onink);display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;padding:14px 24px;margin:0}.status-strip b{font:500 14px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--sun)}.status-strip span{font-size:16px}
+.section h2{max-width:920px}
+.needs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:26px}.need{display:grid;grid-template-rows:auto 1fr;background:white;border:1px solid var(--rule);border-radius:8px;overflow:hidden}.need q{display:block;quotes:none;background:var(--ink);color:var(--onink);font:700 21px/1.25 var(--display);padding:18px 22px}.need .ans{margin:0;padding:16px 22px 20px;font-size:18px;line-height:1.55;max-width:none}.need .ans a{font-weight:600}
+.status-line{border-left:4px solid var(--river);padding-left:12px}
+.bandbar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:22px;padding:10px 0;background:var(--wash)}.bandbar .lab{font:500 14px var(--mono);letter-spacing:.08em;text-transform:uppercase;margin-right:6px}.bandbtn{min-height:52px;padding:8px 16px;border:2px solid var(--ink);border-radius:6px;background:white;color:var(--ink);font:600 17px/1.15 var(--sans);text-align:left;cursor:pointer}.bandbtn small{display:block;font:500 13px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}.bandbtn[aria-pressed=true]{background:var(--ink);color:var(--sun)}.bandbtn[aria-pressed=true] small{color:var(--onink-2)}
+.bandline{font-size:19px;margin:12px 0 0}
+.paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px}.path{display:flex;flex-direction:column;background:white;border:1px solid var(--rule);border-top:8px solid var(--pc);border-radius:8px;padding:22px}.path h3{font-size:27px;margin-top:4px}.path .micro-label{color:var(--ink-2)}.path .who{font-size:16px;color:var(--ink-2);margin:12px 0 0}.path ol{list-style:none;counter-reset:a;margin:8px 0 0;padding:0;display:grid;gap:10px}.path ol li{counter-increment:a;position:relative;padding-left:40px;font-size:17px;line-height:1.45}.path ol li::before{content:counter(a);position:absolute;left:0;top:-1px;width:28px;height:28px;border-radius:50%;background:var(--pc);color:var(--pcf);display:grid;place-items:center;font:700 15px var(--display)}.path .goes{margin:16px 0 0;padding:12px 14px;background:var(--paper);border-radius:6px;font-size:16px;max-width:none}.path .goes b{display:block;font:500 13px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--river)}.path .meta{margin:14px 0 0;padding-top:12px;font-size:15px;color:var(--ink-2);margin-top:auto}.path .meta+p{margin:6px 0 0}.path a{font-weight:600}
+.path.core{--pc:var(--sun);--pcf:var(--ink)}.path.unschool{--pc:var(--ink);--pcf:var(--sun)}.path.liberverse{--pc:var(--ink);--pcf:var(--sun)}
+.pf{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;position:relative}.pf::before{content:"";position:absolute;left:4%;right:4%;top:27px;height:10px;border-radius:5px;background:var(--river)}.pf li{position:relative;padding:0 8px}.pf .dot{position:relative;display:grid;place-items:center;width:64px;height:64px;margin:0 auto;border-radius:50%;background:var(--sun);border:4px solid var(--ink);font:700 24px var(--display)}.pf h3{font-size:20px;text-align:center;margin-top:12px}.pf .q{font-size:15px;color:var(--ink-2);text-align:center;margin:4px auto 0}.pf .ex{margin:12px 0 0;padding:12px;background:white;border:1px solid var(--rule);border-radius:6px;font-size:16px;min-height:96px;max-width:none}.pf .ex b{display:block;font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--river)}
+.pfrules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}.pfrules div{background:var(--wash);border-radius:6px;padding:16px 18px}.pfrules b{display:block;font:700 19px var(--display)}.pfrules span{display:block;font-size:16px;color:var(--ink-2);margin-top:4px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.badge{display:flex;align-items:center;gap:10px;padding:8px 14px 8px 8px;border:2px solid var(--ink);border-radius:999px;background:white;font:600 16px var(--sans)}.badge i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--sun);font:700 15px var(--display);font-style:normal}.badge.on{background:var(--ink);color:var(--sun)}.badge.on i{color:var(--ink)}
+.pilot-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}.pilot-facts div{background:var(--wash);border-radius:6px;padding:16px 18px}.pilot-facts b{display:block;font:700 19px var(--display)}.pilot-facts span{display:block;font-size:17px;color:var(--ink-2);margin-top:4px}
+.six-week{counter-reset:week;list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.six-week li{counter-increment:week;position:relative;background:#fff;border:1px solid var(--rule);border-radius:6px;padding:20px 20px 20px 62px}.six-week li:before{content:counter(week);position:absolute;left:16px;top:17px;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--sun);font:700 18px var(--display)}.six-week b{font:700 20px var(--display);display:block}.six-week span{display:block;color:var(--ink-2);font-size:16px;line-height:1.4;margin-top:4px}
+.current-note{background:var(--paper);border-left:6px solid var(--river);padding:16px 20px;margin-top:22px;border-radius:0 6px 6px 0}.current-note p{margin:4px 0 0}
+.skill-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:22px}.skill-card{background:white;border:1px solid var(--rule);border-radius:6px;padding:18px}.skill-card h3{font-size:21px}.skill-domain{font-size:15px;color:var(--ink-2);margin:4px 0 0}.skill-bands{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}.skill-bands li{font-size:16px;line-height:1.4;padding-top:8px;border-top:1px solid var(--rule)}.skill-bands .sb{display:block;font:500 13px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--river)}.skill-safety{margin-top:18px;padding:16px 20px;border-left:6px solid var(--ink);background:var(--sun);border-radius:0 6px 6px 0;max-width:880px}.skill-safety p{margin:4px 0 0}
+.format-lead{max-width:820px;margin:0}.format-grid .card{display:flex;flex-direction:column;padding:26px}.format-grid .card h3{font-size:27px;margin:10px 0 0}.format-grid .card p:not(.micro-label){font-size:18px;line-height:1.55;margin-top:14px}
+#format .callout.warn{max-width:none;margin-top:22px;padding:22px 26px;background:var(--sun);border-left:7px solid var(--ink);color:var(--ink)}#format .callout.warn strong,#format .callout.warn p{color:var(--ink)}#format .callout.warn strong{font-size:23px}#format .callout.warn p{max-width:930px;font-size:18px}
+.status-card h3{margin-top:8px}
+.closing{background:var(--sun);padding:30px;border-radius:8px;margin-top:24px}.closing h3{font-size:30px}.closing .ctas{margin-top:16px}
+@media(max-width:1000px){.pf{grid-template-columns:1fr;gap:12px}.pf::before{left:31px;right:auto;top:10px;bottom:10px;width:10px;height:auto}.pf li{display:grid;grid-template-columns:64px 1fr;gap:4px 16px;padding:0}.pf .dot{grid-row:span 3;margin:0}.pf h3,.pf .q{text-align:left;margin:0}.pf h3{margin-top:6px}.pf .ex{min-height:0;margin-top:6px}}
+@media(max-width:900px){.paths,.pfrules{grid-template-columns:1fr}.six-week{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.needs{grid-template-columns:1fr}.home-hero{padding-top:30px}.six-week,.pilot-facts{grid-template-columns:1fr}.bandbtn{flex:1 1 45%}.status-strip span{font-size:15px}}
+@media print{.bandbar,.jump{display:none!important}.paths,.format-grid,.needs{grid-template-columns:1fr!important}.need q{background:#fff!important;color:#111!important;border-bottom:1px solid #777}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" id="top">
+<nav aria-label="Main navigation">
+<a class="brand" href="./" aria-label="ARK Learning Lab home">ARK Learning Lab</a>
+<div class="links"><a href="./">Home</a><a href="curriculum.html">Curriculum</a><a href="plans.html">UnSchool</a><a href="liberverse.html">LIBERVERSE</a><a href="meritum/">Adult Pathway</a><a href="proof-kit.html">Proof Kit</a><a href="pricing.html">Learning formats</a></div>
+</nav>
+<div class="wrap hero home-hero">
+<p class="eyebrow">Explore everything · ages 6–18, plus adult learners</p>
+<h1>Everything ARK Learning Lab offers, on one page.</h1>
+<p class="lead">Try a sample project, see what each pathway looks like by age, and read the practical details. Jump to a section:</p>
+<nav class="jump" aria-label="Sections on this page"><a href="#sample">Try a sample</a><a href="#needs">Why ARK</a><a href="#pathways">Pathways by age</a><a href="#portfolio">Portfolio</a><a href="#pilot">River Pilot</a><a href="#skills">Skills</a><a href="#format">Formats</a><a href="#logistics">Readiness</a><a href="#next">FAQ</a></nav>
+</div>
+<p class="status-strip"><b>Important status</b><span>Draft enrichment programme, not an accredited school</span><span>Not an official Liberland government institution</span><span>Enrolment and payments are not open</span><span>Nothing runs at ARK Village yet</span></p>
+</header>
+<main id="main">
+
+<section class="section sample" id="sample" aria-labelledby="sample-title"><div class="wrap">
+<p class="eyebrow">Try it now · sample river project · Navigators, ages 9–11</p>
+<h2 id="sample-title">One river chart. One question. One piece of work to keep.</h2>
+<div class="sample-grid">
+<div class="sample-steps">
+<p class="micro-label">Do this together, about 30 minutes</p>
+<ol>
+<li><b>Choose a river.</b> The Danube, or one of the other <a href="rivers.html">river case files</a>.</li>
+<li><b>Read a prepared chart.</b> What goes up? What goes down?</li>
+<li><b>Ask one question</b> about what the data shows.</li>
+<li><b>Make a graph or sketch</b> of the part that answers it.</li>
+<li><b>Explain one finding</b> and one thing the data cannot prove.</li>
+<li><b>Add it to a free portfolio</b> as piece 2, Observations &amp; data.</li>
+</ol>
+</div>
+<figure class="artifact" aria-labelledby="artifact-caption">
+<p class="artifact-tag">Illustrative example · not a real learner’s work</p>
+<div class="artifact-sheet">
+<p class="artifact-field"><b>Question</b>Is the Danube lower in late summer than in spring?</p>
+<svg class="artifact-chart" viewBox="0 0 320 150" role="img" aria-labelledby="chart-title chart-desc"><title id="chart-title">Sketch of river level by month</title><desc id="chart-desc">A hand-drawn style line that is high in April and May and drops to its lowest point in August and September.</desc><path d="M20 130H310M20 130V12" stroke="oklch(.2 .02 95)" stroke-width="2" fill="none"/><path d="M28 74 C60 52 84 30 112 32 S170 70 204 104 S256 118 300 96" stroke="oklch(.2 .02 95)" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="112" cy="32" r="6" fill="oklch(.86 .165 92)" stroke="oklch(.2 .02 95)" stroke-width="2"/><circle cx="236" cy="113" r="6" fill="oklch(.86 .165 92)" stroke="oklch(.2 .02 95)" stroke-width="2"/><text x="96" y="18" font-size="13" fill="oklch(.2 .02 95)">May high</text><text x="206" y="144" font-size="13" fill="oklch(.2 .02 95)">Aug low</text></svg>
+<p class="artifact-field"><b>Finding</b>The river was highest in May and lowest in August.</p>
+<p class="artifact-field"><b>What the data can’t prove</b>It doesn’t show why. Rain, snowmelt and dams could all matter.</p>
+</div>
+<figcaption id="artifact-caption">What a finished portfolio piece can look like. An adult checks it, then it’s filed.</figcaption>
+</figure>
+</div>
+<div class="ctas"><a class="btn" href="rivers.html">Open river maps &amp; data</a><a class="btn line" href="portfolio.html">Start a free portfolio</a><a class="btn line" href="mailto:kat@arklearninglab.com?subject=Feedback%20on%20ARK%20Learning%20Lab">Send feedback to ARK</a></div>
+<p class="note status-line">Tried the sample? Tell us what worked and what didn’t at <a href="mailto:kat@arklearninglab.com?subject=Feedback%20on%20ARK%20Learning%20Lab">kat@arklearninglab.com</a>. Please don’t include your child’s full name or school.</p>
+</div></section>
+
+<section class="section wash" id="about-site" aria-labelledby="about-site-title"><div class="wrap">
+<div class="site-intro"><h2 id="about-site-title">What this website does</h2><ul>
+<li><b>Shows what learners actually do.</b> Concrete activities for each pathway and age band, from drawing a river at 6 to defending a policy brief at 17.</li>
+<li><b>Gives you free tools to use now.</b> A <a href="portfolio.html">portfolio builder</a>, a <a href="plans.html">learning-plan builder</a>, <a href="rivers.html">river maps and data</a>, the <a href="continuums.html">7 Continuums self-check</a> and the <a href="proof-kit.html">Proof Kit</a> for checking portfolio work.</li>
+<li><b>Says clearly what is not ready.</b> This is not a school. Enrolment and payments are not open. Mentor services are still being set up. Nothing runs at ARK Village in Serbia yet.</li>
+</ul></div>
+<aside class="provider-note" id="education-provider" aria-labelledby="education-provider-title"><a href="https://hillcastleschool.com/"><img src="hill-castle-logo.svg" alt="Hill Castle International School" width="200" height="75"></a><div><p class="micro-label">Separate online school</p><h2 id="education-provider-title">Looking for a full school programme?</h2><p>In Hill Castle’s words: “Hill Castle International School provides accredited online American education for students ages 5-19. Our courses satisfy all legal requirements for Czechia, Slovakia and other EU countries. HCIS Diplomas are accepted by universities worldwide.”</p><p>Hill Castle is separate from ARK. ARK is not a school and does not award diplomas. Check any school’s accreditation and recognition directly with the school and your local authorities.</p><p class="provider-links"><a href="https://hillcastleschool.com/">Visit Hill Castle</a> · <a href="about.html#education-provider">More about the provider</a></p></div></aside>
+</div></section>
+
+<section class="section" id="needs" aria-labelledby="needs-title"><div class="wrap">
+<p class="eyebrow">1 · What ARK solves</p>
+<h2 id="needs-title">What does ARK help your child do?</h2>
+<div class="needs">
+<article class="need"><q>“My child needs structure, but a one-size-fits-all course isn’t working.”</q><p class="ans">Choose a structured pathway or a learner-led project. Start with a clear goal, break it into steps and use a <a href="plans.html">one-page learning plan</a> to track what happens next.</p></article>
+<article class="need"><q>“They finish worksheets, but I can’t see what they really understand.”</q><p class="ans">Learners make something: a map, graph, model, explanation or presentation. They collect it in a <a href="#portfolio">portfolio</a> so you can see the work, not just a score.</p></article>
+<article class="need"><q>“I want learning to connect to real life.”</q><p class="ans">In the draft <a href="#pilot">River Pilot</a>, learners read river data, investigate a question and develop a recommendation. The Danube is one of five featured rivers. The pilot is designed to run online, not at ARK Village, and no cohort is open yet.</p></article>
+<article class="need"><q>“My child has interests that don’t fit neatly into a subject.”</q><p class="ans">A learner might explore water use, food, digital privacy or a community problem. They choose a question and how to present their findings, while an adult helps set goals and checkpoints.</p></article>
+<article class="need"><q>“I want them to understand technology, not just use it.”</q><p class="ans">The <a href="liberverse.html">LIBERVERSE</a> materials introduce privacy, data, coding and AI through age-banded activities. Learners can use writing, drawing, speaking or digital work to show their thinking.</p></article>
+<article class="need"><q>“I need to know what my role is.”</q><p class="ans">Parents and guardians help choose goals, set a routine, supervise where needed and review the work. The free plan builder gives you a place to start. Mentor support is part of the <em>draft</em> model, not yet an available service.</p></article>
+</div>
+<div class="ctas"><a class="btn" href="plans.html">Try the free learning-plan builder</a><a class="btn line" href="#pilot">Explore the River Pilot</a></div>
+</div></section>
+
+<section class="section wash" id="pathways" aria-labelledby="pathways-title"><div class="wrap">
+<p class="eyebrow">2 · Pathways, as activities</p>
+<h2 id="pathways-title">Pick an age. See exactly what your child would do.</h2>
+<p class="intro">Three youth pathways, four age bands. Adults start at the <a href="meritum/">Adult Pathway</a>. Age bands are planning guides, not grade levels: a learner can move up or down.</p>
+<div class="bandbar" role="group" aria-label="Choose a learner age band"><span class="lab">Age band</span></div>
+<p class="bandline" id="bandline" aria-live="polite"><b>Navigators · Ages 9–11.</b> Real charts, fair tests and first block code.</p>
+<div class="paths" id="paths">
+<article class="path core"><p class="micro-label">Structured lessons</p><h3>Core Academy</h3><p class="who">This term, a Navigator will:</p><ol><li>Read a real Danube flow chart and explain it in three sentences</li><li>Run a fair test: which soil holds the most water?</li><li>Compare two maps of the same border and list what is different</li></ol><p class="goes"><b>Goes in the portfolio</b>A chart explanation and a fair-test results table</p><p class="meta">60–90 minutes a lesson · 8 units of 4 lessons</p><p><a href="curriculum.html#sequence">See all 8 units</a></p></article>
+<article class="path unschool"><p class="micro-label">Learner-chosen projects</p><h3>UnSchool</h3><p class="who">This term, a Navigator will:</p><ol><li>Choose a project, like cutting your home’s water use</li><li>Measure a tap for a week, make one change, then measure again</li><li>Show the before-and-after chart and explain what changed</li></ol><p class="goes"><b>Goes in the portfolio</b>A data log and a before-and-after chart</p><p class="meta">2–4 project hours a week · 3 projects a year</p><p><a href="plans.html">Make the learning plan</a></p></article>
+<article class="path liberverse"><p class="micro-label">Digital skills</p><h3>LIBERVERSE Learning Lab</h3><p class="who">This term, a Navigator will:</p><ol><li>Make a personal privacy checklist (no real passwords)</li><li>Build a block-code mini-game and keep a bug log</li><li>Train a card sorter, find where it gets things wrong, then fix it</li></ol><p class="goes"><b>Goes in the portfolio</b>A working mini-game and its bug log</p><p class="meta">90 minutes a week · 6 modules and a 4-week capstone</p><p><a href="liberverse.html#modules">See all 24 modules</a></p></article>
+</div>
+<noscript><p class="note">Showing the Navigators (ages 9–11) examples. Turn on JavaScript to switch age bands, or see every activity on the <a href="curriculum.html">curriculum</a> and <a href="liberverse.html">LIBERVERSE</a> pages.</p></noscript>
+<p class="note">Activities are examples from the draft curriculum. No route is faster or more prestigious. Liberland is one optional civics case study, not a belief test.</p>
+</div></section>
+
+<section class="section" id="portfolio" aria-labelledby="portfolio-title"><div class="wrap">
+<p class="eyebrow">3 · The portfolio</p>
+<h2 id="portfolio-title">Five pieces of work. One clear record of learning.</h2>
+<p class="intro">Every pathway builds the same five-piece portfolio. The examples below change with the age band you picked above.</p>
+<ol class="pf" id="pf"><li><span class="dot">1</span><h3>Question &amp; map</h3><p class="q">What am I trying to find out, and where?</p><p class="ex"><b>Navigators example</b>An annotated river map and one question</p></li><li><span class="dot">2</span><h3>Observations &amp; data</h3><p class="q">What did I notice, count or measure?</p><p class="ex"><b>Navigators example</b>A bar chart made from real gauge data</p></li><li><span class="dot">3</span><h3>Design or build</h3><p class="q">What did I make, test or write?</p><p class="ex"><b>Navigators example</b>A tested soil or water-saving design</p></li><li><span class="dot">4</span><h3>Feedback &amp; revision</h3><p class="q">What advice did I get, and what did I change?</p><p class="ex"><b>Navigators example</b>Mentor feedback and the change I made</p></li><li><span class="dot">5</span><h3>Explain &amp; reflect</h3><p class="q">What did I learn, and what can’t my evidence prove?</p><p class="ex"><b>Navigators example</b>A three-sentence explanation of what I found</p></li></ol>
+<div class="pfrules">
+<div><b>Any format counts</b><span>Drawing, writing, speaking, a model, a photo of a build, code or a chart. A camera is never required.</span></div>
+<div><b>An adult checks each piece</b><span>A parent, guardian or pod facilitator ticks it off. Every four lessons, you review it together.</span></div>
+<div><b>Private by default</b><span>Use a nickname. The portfolio builder saves only on your device. Nothing is published.</span></div>
+</div>
+<h3 style="margin-top:34px">Badges, not money.</h3>
+<p>A finished five-piece portfolio earns a printable certificate for that age band. Learners never get crypto, tokens or Liberland Merits. The <a href="proof-kit.html">Proof Kit</a> can let someone check the work later without seeing your child’s name.</p>
+<div class="badges" id="badges"></div>
+<div class="ctas"><a class="btn" href="portfolio.html">Start a free portfolio</a><a class="btn line" href="proof-kit.html">See how work is checked</a><a class="btn line" href="continuums.html">Learner agency self-check</a></div>
+</div></section>
+
+<section class="section wash" id="pilot" aria-labelledby="pilot-title"><div class="wrap">
+<p class="eyebrow">4 · ARK River Pilot · six-week draft · online</p>
+<h2 id="pilot-title">Six weeks. One river. One recommendation.</h2>
+<p class="intro">A draft online project using real river data. The Danube is <b>one</b> test river; learners can also choose the Mississippi, Amazon, Nile, Mekong or a river near home. The plan is one 90-minute online session a week, plus an optional project block at home. No cohort is open yet.</p>
+<div class="pilot-facts"><div><b>Where it would run</b><span>Designed for online sessions, with print packs for screen-free days.</span></div><div><b>Which river</b><span>The Danube is one test river, not the only one. <a href="rivers.html">See all five river case files</a>.</span></div><div><b>Not at ARK Village yet</b><span>The river test does not run at ARK Village in Serbia. On-site sessions are not open.</span></div></div>
+<ol class="six-week"><li><b>Read the river</b><span>Annotate a prepared map and write one question.</span></li><li><b>Water</b><span>Read gauge data, compare years and name what the evidence cannot prove.</span></li><li><b>Who lives here?</b><span>Make a habitat sketch and species list from field guides, photos or a safe walk near home.</span></li><li><b>Food &amp; resources</b><span>Trace one resource journey and look for a useful improvement.</span></li><li><b>Design</b><span>Build and test a small, low-risk prototype at home.</span></li><li><b>Share &amp; decide</b><span>Present an evidence-backed recommendation online and reflect.</span></li></ol>
+<div class="current-note"><strong>Illustrative plan, not a live cohort.</strong><p>ARK Village in Apatin, Serbia, is a possible future option only. Local legal review, safeguarding, staffing, consent and site readiness must be confirmed before any activity with minors happens there.</p></div>
+<div class="ctas"><a class="btn" href="mailto:kat@arklearninglab.com?subject=ARK%20River%20Pilot%20waitlist">Join the River Pilot waitlist</a><a class="btn line" href="rivers.html">Open river maps &amp; data</a><a class="btn line" href="curriculum.html#sequence">See Unit 01 in the curriculum</a></div>
+</div></section>
+
+<section class="section" id="skills" aria-labelledby="skills-title"><div class="wrap">
+<p class="eyebrow">5 · Practical independence skills</p>
+<h2 id="skills-title">Hands that can fix, grow, cook and plan.</h2>
+<p class="intro">Ten skill families connected to the curriculum, with one task for each age band.</p>
+<div class="skill-grid">
+<article class="skill-card"><h3>Repair &amp; mend</h3><p class="skill-domain">Design + materials</p><ul class="skill-bands"><li><span class="sb">Explorers · 6–8</span>Sew a button back on</li><li><span class="sb">Navigators · 9–11</span>Patch a bike inner tube</li><li><span class="sb">Builders · 12–14</span>Diagnose a wobbly chair joint</li><li><span class="sb">Architects · 15–18</span>Log, cost and fix a household fault</li></ul></article>
+<article class="skill-card"><h3>Grow food</h3><p class="skill-domain">Life science + measurement</p><ul class="skill-bands"><li><span class="sb">Explorers · 6–8</span>Start a seedling and draw it weekly</li><li><span class="sb">Navigators · 9–11</span>Compare two soils in a fair test</li><li><span class="sb">Builders · 12–14</span>Plan a raised bed by yield</li><li><span class="sb">Architects · 15–18</span>Run a season trial with data</li></ul></article>
+<article class="skill-card"><h3>Cook &amp; store</h3><p class="skill-domain">Health + chemistry</p><ul class="skill-bands"><li><span class="sb">Explorers · 6–8</span>Make a no-heat snack safely</li><li><span class="sb">Navigators · 9–11</span>Plan a low-cost family meal</li><li><span class="sb">Builders · 12–14</span>Cook with a food-safety checklist</li><li><span class="sb">Architects · 15–18</span>Budget a week of meals for four</li></ul></article>
+<article class="skill-card"><h3>Water sense</h3><p class="skill-domain">Earth science + data</p><ul class="skill-bands"><li><span class="sb">Explorers · 6–8</span>Track where water goes at home</li><li><span class="sb">Navigators · 9–11</span>Measure a tap’s daily use</li><li><span class="sb">Builders · 12–14</span>Model a rain-catch system</li><li><span class="sb">Architects · 15–18</span>Audit and cut a site’s water use</li></ul></article>
+<article class="skill-card"><h3>First-aid aware</h3><p class="skill-domain">Health + communication</p><ul class="skill-bands"><li><span class="sb">Explorers · 6–8</span>Know when and how to call for help</li><li><span class="sb">Navigators · 9–11</span>Stock and explain a kit</li><li><span class="sb">Builders · 12–14</span>Practise with a qualified instructor</li><li><span class="sb">Architects · 15–18</span>Take a recognised first-aid course</li></ul></article>
+<article class="skill-card"><h3>Energy at home</h3><p class="skill-domain">Physics + economics</p><ul class="skill-bands"><li><span class="sb">Explorers · 6–8</span>Spot what uses power</li><li><span class="sb">Navigators · 9–11</span>Read a meter for a week</li><li><span class="sb">Builders · 12–14</span>Build a safe solar-oven model</li><li><span class="sb">Architects · 15–18</span>Cost an efficiency upgrade</li></ul></article>
+<article class="skill-card"><h3>Find your way</h3><p class="skill-domain">Geography + maths</p><ul class="skill-bands"><li><span class="sb">Explorers · 6–8</span>Draw a map of the route home</li><li><span class="sb">Navigators · 9–11</span>Use a compass on a set course</li><li><span class="sb">Builders · 12–14</span>Plan a walk with a paper map</li><li><span class="sb">Architects · 15–18</span>Lead a navigated route, supervised</li></ul></article>
+<article class="skill-card"><h3>Be ready</h3><p class="skill-domain">Civics + responsibility</p><ul class="skill-bands"><li><span class="sb">Explorers · 6–8</span>Learn the family meeting point</li><li><span class="sb">Navigators · 9–11</span>Build a household contact card</li><li><span class="sb">Builders · 12–14</span>Draft a household emergency plan</li><li><span class="sb">Architects · 15–18</span>Run a drill and improve the plan</li></ul></article>
+<article class="skill-card"><h3>Money &amp; trade</h3><p class="skill-domain">Economics + maths</p><ul class="skill-bands"><li><span class="sb">Explorers · 6–8</span>Save toward one goal</li><li><span class="sb">Navigators · 9–11</span>Compare prices per unit</li><li><span class="sb">Builders · 12–14</span>Run a tiny stall and keep books</li><li><span class="sb">Architects · 15–18</span>Write a simple business budget</li></ul></article>
+<article class="skill-card"><h3>Tool literacy</h3><p class="skill-domain">Engineering + safety</p><ul class="skill-bands"><li><span class="sb">Explorers · 6–8</span>Name and carry tools safely</li><li><span class="sb">Navigators · 9–11</span>Measure, mark and cut card</li><li><span class="sb">Builders · 12–14</span>Build a small item with hand tools</li><li><span class="sb">Architects · 15–18</span>Teach a low-risk skill to others</li></ul></article>
+</div>
+<div class="skill-safety"><strong>Safety and supervision come first.</strong><p>First aid, food safety, fire and power tools require qualified instruction and appropriate adult supervision. Use safe, age-appropriate alternatives; no folk cures or unsafe shortcuts.</p></div>
+</div></section>
+
+<section class="section where" id="format" aria-labelledby="format-title"><div class="wrap" id="where">
+<p class="eyebrow">6 · What the format actually is</p>
+<h2 id="format-title">Print at home, study online or meet in your own pod.</h2>
+<p class="format-lead">One learning spine, three practical ways to use it. Choose the setting that fits your family or learning community.</p>
+<div class="format-grid"><article class="card"><p class="micro-label">Offline-friendly</p><h3>Un-screen pack</h3><p>Print lesson cards, field journal and data sheets. An adult supports the schedule and supervises activities that need it.</p></article><article class="card"><p class="micro-label">Flexible pace</p><h3>Online course</h3><p>Work through modules with low-bandwidth and private portfolio options. Cameras are not required; paper, audio and visual evidence can count.</p></article><article class="card"><p class="micro-label">Local group</p><h3>Pod or microschool</h3><p>A small group uses its own home, library or other suitable venue, with a named adult facilitator responsible for the setting.</p></article></div>
+<div class="callout warn"><strong>Nothing runs at ARK Village yet.</strong><p>No lessons, river tests or visit days take place at ARK Village in Apatin, Serbia, at this stage. It is a possible future option only. Local legal review, safeguarding, staffing, consent and site readiness must be confirmed before any activity with minors begins there.</p></div>
+</div></section>
+
+<section class="section" id="logistics" aria-labelledby="logistics-title"><div class="wrap">
+<p class="eyebrow">7 · Support and readiness</p>
+<h2 id="logistics-title">The practical details, without the guesswork.</h2>
+<div class="grid3"><article class="card status-card"><p class="micro-label">Weekly time</p><h3>Depends on the route</h3><p>Core Academy: 60–90 minutes per lesson. UnSchool: roughly 2–4 project hours a week. LIBERVERSE: about 90 minutes a week.</p></article><article class="card status-card"><p class="micro-label">Mentor support</p><h3>Still being defined</h3><p>Draft plans describe online kickoff, review and facilitator check-ins. The mentor roster and mentor-to-learner ratio are not yet confirmed.</p></article><article class="card status-card"><p class="micro-label">Readiness</p><h3>Not open for enrolment</h3><p>Curriculum, safeguarding, staffing and local legal review are still in development. Nothing here is a live booking or purchase offer.</p></article></div>
+<p class="note"><a href="pricing.html">Explore the draft learning formats</a> and <a href="pricing.html#payment">how payment will work, including cryptocurrency</a>.</p>
+<div class="current-note"><strong>Not a school or credential.</strong><p>ARK Learning Lab is a non-formal enrichment programme in development, not an accredited school or qualification. Families remain responsible for local education requirements.</p></div>
+</div></section>
+
+<section class="section wash" id="next" aria-labelledby="next-title"><div class="wrap">
+<p class="eyebrow">Questions families ask</p>
+<h2 id="next-title">No pressure to enrol. Start with the details.</h2>
+<details><summary>What does a normal week look like?</summary><p>It depends on the pathway: Core Academy is one or two lessons of 60–90 minutes, UnSchool is roughly 2–4 project hours, and LIBERVERSE is about 90 minutes. Each session ends with one piece of work filed in the portfolio. You spend about two minutes a session checking in, and ten minutes every fourth lesson reviewing the portfolio together.</p></details>
+<details><summary>Can children earn Liberland Merits or crypto?</summary><p>No. Learners never get crypto wallets, tokens, payments or Liberland Merits. A finished portfolio earns a printable certificate for the learner’s age band instead.</p></details>
+<details><summary>Can parents pay in cryptocurrency?</summary><p>Yes, once enrolment opens. Adults will be able to pay ARK invoices in Bitcoin, Ethereum, US dollar stablecoins or Liberland Dollars, as well as by card or bank transfer. Nothing can be paid yet. <a href="pricing.html#payment">See how payment will work</a>.</p></details>
+<details><summary>Does the river test run at ARK Village?</summary><p>No. The ARK River Pilot is designed to run online, and no cohort is open yet. The Danube is one test river among five. ARK Village in Serbia is a possible future option only.</p></details>
+<details><summary>Can we enrol today?</summary><p>No. Enrolment is not open. The site does not accept applications, payment details or enrolments.</p></details>
+<details><summary>What is the Proof Kit?</summary><p>A working prototype for checking portfolio work. A facilitator can sign a learner’s work after parent consent, print a certificate and let anyone check it later. Files never leave the browser. <a href="proof-kit.html">Open the Proof Kit</a>.</p></details>
+<details><summary>How do I give feedback?</summary><p>Email <a href="mailto:kat@arklearninglab.com?subject=Feedback%20on%20ARK%20Learning%20Lab">kat@arklearninglab.com</a>. Tell us what you tried, what was clear and what got in the way. Please don’t include your child’s full name or school. Safeguarding concerns follow the <a href="safeguarding.html">safeguarding page</a>.</p></details>
+<div class="closing"><p class="micro-label">For families, learners and pod leaders</p><h3>Choose a question. Build the evidence. Explain the result.</h3><p>Try the free tools first and see whether ARK Learning Lab fits your learner.</p><div class="ctas"><a class="btn" href="#sample">Try a sample river project</a><a class="btn line" href="portfolio.html">Start a free portfolio</a><a class="btn line" href="./">Back to the homepage</a></div></div>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="fl"><a href="./">Home</a><a href="overview.html" aria-current="page">Explore everything</a><a href="about.html">About</a><a href="curriculum.html">Curriculum</a><a href="liberverse.html">LIBERVERSE</a><a href="meritum/">Adult Pathway</a><a href="portfolio.html">Portfolio</a><a href="proof-kit.html">Proof Kit</a><a href="plans.html">Learning plans</a><a href="mentors.html">Mentors</a><a href="pricing.html">Learning formats</a><a href="safeguarding.html">Safeguarding</a><a href="continuums.html">7 Continuums</a><a href="mailto:kat@arklearninglab.com?subject=Feedback%20on%20ARK%20Learning%20Lab">kat@arklearninglab.com</a></div><p>ARK Learning Lab is a draft enrichment programme for ages 6–18, not an accredited school or qualification and not an official institution of the Liberland government. Enrolment, payment and ARK Village activities are not open. No student work or outcome claims are represented as real until a cohort has completed and appropriate permissions are in place.</p></div></footer>
+<script src="ark-bands.js"></script>
+<script>
+(function(){
+  const A=window.ARK;if(!A)return;
+  const bar=document.querySelector('.bandbar'),paths=document.getElementById('paths'),pf=document.getElementById('pf'),badges=document.getElementById('badges'),line=document.getElementById('bandline');
+  A.bands.forEach(b=>{const x=document.createElement('button');x.type='button';x.className='bandbtn';x.dataset.band=b.k;x.setAttribute('aria-pressed','false');x.innerHTML=b.n+'<small>'+b.a+'</small>';bar.appendChild(x)});
+  function set(k){
+    const b=A.bands.find(x=>x.k===k)||A.bands[1];
+    document.querySelectorAll('.bandbtn').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.band===b.k)));
+    line.innerHTML='<b>'+b.n+' · '+b.a+'.</b> '+b.line;
+    paths.innerHTML=A.paths.map(p=>'<article class="path '+p.id+'"><p class="micro-label">'+p.tag+'</p><h3>'+p.name+'</h3><p class="who">This term, '+(/^[AEIOU]/.test(b.n)?'an ':'a ')+b.n.slice(0,-1)+' will:</p><ol>'+p.acts[b.k].map(t=>'<li>'+t+'</li>').join('')+'</ol><p class="goes"><b>Goes in the portfolio</b>'+p.port[b.k]+'</p><p class="meta">'+p.time+'</p><p><a href="'+p.link+'">'+p.linkText+'</a></p></article>').join('');
+    pf.innerHTML=A.pieces.map((s,i)=>'<li><span class="dot">'+(i+1)+'</span><h3>'+s.t+'</h3><p class="q">'+s.d+'</p><p class="ex"><b>'+b.n+' example</b>'+A.examples[b.k][i]+'</p></li>').join('');
+    badges.innerHTML=A.bands.map(x=>'<span class="badge'+(x.k===b.k?' on':'')+'"><i>'+x.n[0]+'</i>'+x.n+' certificate</span>').join('');
+    try{localStorage.setItem('ark-band',b.k)}catch(e){}
+  }
+  bar.addEventListener('click',e=>{const x=e.target.closest('.bandbtn');if(x)set(x.dataset.band)});
+  let start='9-11';try{start=localStorage.getItem('ark-band')||start}catch(e){}
+  set(start);
+})();
+</script>
+<script src="ark-nav.js" defer></script>
+</body>
+</html>
